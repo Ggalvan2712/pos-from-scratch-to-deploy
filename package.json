@@ -3,7 +3,7 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "build": "vite build",
+        "build": "vue-tsc && vite build",
         "dev": "vite",
         "lint": "eslint resources/js --ext .js,.ts,.vue --ignore-path .gitignore --fix"
     },
@@ -30,5 +30,13 @@
         "vite": "^7.0.7",
         "vue": "^3.4.0",
         "vue-tsc": "^2.0.24"
+    },
+    "overrides": {
+        "@vitejs/plugin-vue": {
+            "vite": "^7.0.0"
+        },
+        "@tailwindcss/vite": {
+            "vite": "^7.0.0"
+        }
     }
 }
